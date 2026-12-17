@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+python-multipart
+pypdf
+chromadb
+ollama
+langchain-text-splitters
+gradio
